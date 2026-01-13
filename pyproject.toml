@@ -1,0 +1,22 @@
+[project]
+name = "merkle-tree-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pytezos>=3.16.1",
+    "smartpy-tezos>=0.23.3",
+    "tzmerkle>=0.3.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[dependency-groups]
+dev = [
+    "python-dotenv>=1.2.1",
+]
